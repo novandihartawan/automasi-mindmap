@@ -1,0 +1,6 @@
+# Secrets - jangan pernah commit
+.env
+
+# File sementara / backup
+backups/
+*.log
